@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAmazonawsS3outposts",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-amazonaws-s3outposts"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-amazonaws-s3outposts?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
